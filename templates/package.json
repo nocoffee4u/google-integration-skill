@@ -1,0 +1,23 @@
+{
+  "name": "g-integration",
+  "version": "1.0.0",
+  "description": "Google Cloud API integration for Gmail, Calendar, Slides, Sheets, and Docs",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "auth": "node auth.js",
+    "test-gmail": "node examples/gmail.js",
+    "test-calendar": "node examples/calendar.js",
+    "test-sheets": "node examples/sheets.js",
+    "test-slides": "node examples/slides.js",
+    "test-docs": "node examples/docs.js"
+  },
+  "keywords": ["google", "gmail", "calendar", "sheets", "slides", "docs", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "googleapis": "^134.0.0",
+    "open": "^10.0.3"
+  }
+}
